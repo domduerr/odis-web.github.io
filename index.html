@@ -2,42 +2,16 @@
 <html>
 
 <head>
-  <style>
-    /* change color of checkboxes on hover */
-    input[type="checkbox"]:hover {
-      accent-color: brightness(1.5);
-    }
-
-    table {
-      border-collapse: collapse;
-    }
-
-    /* <g> in svg to prevent marking text when dragging */
-    .prevent-select {
-      -webkit-user-select: none;
-      /* Safari */
-      -ms-user-select: none;
-      /* IE 10 and IE 11 */
-      user-select: none;
-      /* Standard syntax */
-    }
-
-    /* spacing between list items when listing concepts */
-    li:not(:last-child) {
-      padding-bottom: 15px;
-    }
-
-    /* body {
-      padding-left: 200px;
-      padding-right: 200px;
-    } */
-  </style>
-<link rel="modulepreload" href="/odis-web-9c2ed92c863884a9.js" crossorigin="anonymous" integrity="sha384-nKy00zvtHFbl0WzJEAUqMlg4MulLKK8obUAcmHDfK0zdnR8kVDXjbgXduQhHvY6Q"><link rel="preload" href="/odis-web-9c2ed92c863884a9_bg.wasm" crossorigin="anonymous" integrity="sha384-2dN0Mu+I7iiupY9Zsx9rF4IlQMyB2Q56JAx79JC5bfA8lMe7/CWu28jhEQW952Cp" as="fetch" type="application/wasm"></head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Odis-Web</title>
+  <link rel="stylesheet" href="/tailwind-5ef5ed38eb7760db.css" integrity="sha384-ZjQBRxFMjTbgHx2P0L2QB6G0ajZAfh074VNe0l/S4RLOhpWVU4lB801GbaORlBmw"/>
+<link rel="modulepreload" href="/odis-web-424e6d9595c0205a.js" crossorigin="anonymous" integrity="sha384-NBx3YOAADLG8L5onp+tELOMmqJ9BgD6M5rht0zKfRd5gQQYkGpBQQyOXc49fbZHE"><link rel="preload" href="/odis-web-424e6d9595c0205a_bg.wasm" crossorigin="anonymous" integrity="sha384-9buN+asJyaFZznJih2efnn+f82gOgRSh1xyAkwOEgdwegvXhCSaaogokJpW9vgxM" as="fetch" type="application/wasm"></head>
 
 <body>
 <script type="module">
-import init, * as bindings from '/odis-web-9c2ed92c863884a9.js';
-const wasm = await init({ module_or_path: '/odis-web-9c2ed92c863884a9_bg.wasm' });
+import init, * as bindings from '/odis-web-424e6d9595c0205a.js';
+const wasm = await init({ module_or_path: '/odis-web-424e6d9595c0205a_bg.wasm' });
 
 
 window.wasmBindings = bindings;
